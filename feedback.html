@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Give us a review</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="home.html"> <img src="photos/logo.png" height="100px" alt=""></a>
+        </div>
+        <nav class="mobile-nav open close">
+            <button class="closeMenuBtn hideOnWide">
+                <img src="photos/closeMenu.gif" alt="">
+            </button>
+            <ul>
+                <li> <a href="home.html">Home</a> </li>
+                <li> <a href="pizza.html">🍕 Pizzas</a> </li>
+                <li> <a href="side.html">🍟 Sides</a> </li>
+                <li> <a href="drink.html">🥤 Drinks</a> </li>
+            </ul>
+        </nav>
+
+        <button class="openMenuBtn hideOnWide">
+            <img src="photos/openMenu.gif" alt="">
+        </button>
+
+
+    </header>
+    <h2>Tell us how we did</h2>
+
+
+    <form>
+        <label for="name">Full name:</label><br>
+        <input class="form" type="text" id="name" name="name"><br>
+       
+
+        <label for="email">Email address</label><br>
+        <input class="form" type="text" id="email" name="email"><br>
+
+        <label for="rate">Rate our pizza</label><br>
+        <select class="form" name="rating">
+            
+            <option value="0">Select</option>
+            <option value="1">1 Star</option>
+            <option value="2">2 Stars</option>
+            <option value="3">3 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="5">5 Stars</option>
+        </select><br>
+
+        <label for="comment"> write your comment</label><br>
+            <textarea class="form" name="comment" id="comment" rows="4" cols="50"></textarea><br>
+            </textarea>
+
+            <button class="submit">Submit</button>
+    </form>
+</body>
+<script src="feedback.js"></script>
+</html>
